@@ -1,0 +1,13 @@
+git init -b main
+    * Add all your project files:
+```bash
+git add .
+    * Save a snapshot of the files:
+```bash
+git commit -m "Initial commit: Create presentable version of Stock Analyzer"
+    * Connect your project to GitHub (replace `<URL>` with the HTTPS URL from your new repository's page):
+```bash
+git remote add origin <URL>
+    * Push your code. Because you've already logged in with the `gh` tool, it will connect automatically without asking for a password.
+```bash
+git push -u origin main
